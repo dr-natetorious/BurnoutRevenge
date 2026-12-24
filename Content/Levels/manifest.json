@@ -1,0 +1,102 @@
+[
+  {
+    "name": "nyc_chinatown",
+    "label": "NYC Chinatown",
+    "file": "nyc_chinatown.json"
+  },
+  {
+    "name": "hk_nathan_road",
+    "label": "Hong Kong Nathan Road",
+    "file": "hk_nathan_road.json"
+  },
+  {
+    "name": "tokyo_shibuya",
+    "label": "Tokyo Shibuya",
+    "file": "tokyo_shibuya.json"
+  },
+  {
+    "name": "london_city",
+    "label": "London City",
+    "file": "london_city.json"
+  },
+  {
+    "name": "paris_champs",
+    "label": "Paris Champs-Elysees",
+    "file": "paris_champs.json"
+  },
+  {
+    "name": "chicago_loop",
+    "label": "Chicago The Loop",
+    "file": "chicago_loop.json"
+  },
+  {
+    "name": "sf_downtown",
+    "label": "San Francisco Downtown",
+    "file": "sf_downtown.json"
+  },
+  {
+    "name": "lasvegas_strip",
+    "label": "Las Vegas Strip",
+    "file": "lasvegas_strip.json"
+  },
+  {
+    "name": "miami_southbeach",
+    "label": "Miami South Beach",
+    "file": "miami_southbeach.json"
+  },
+  {
+    "name": "singapore_marina",
+    "label": "Singapore Marina Bay",
+    "file": "singapore_marina.json"
+  },
+  {
+    "name": "dubai_downtown",
+    "label": "Dubai Downtown",
+    "file": "dubai_downtown.json"
+  },
+  {
+    "name": "sydney_cbd",
+    "label": "Sydney CBD",
+    "file": "sydney_cbd.json"
+  },
+  {
+    "name": "barcelona_gothic",
+    "label": "Barcelona Gothic",
+    "file": "barcelona_gothic.json"
+  },
+  {
+    "name": "rome_colosseum",
+    "label": "Rome Colosseum",
+    "file": "rome_colosseum.json"
+  },
+  {
+    "name": "seoul_gangnam",
+    "label": "Seoul Gangnam",
+    "file": "seoul_gangnam.json"
+  },
+  {
+    "name": "montreal_oldtown",
+    "label": "Montreal Old Town",
+    "file": "montreal_oldtown.json"
+  },
+  {
+    "name": "saopaulo_paulista",
+    "label": "Sao Paulo Paulista",
+    "file": "saopaulo_paulista.json"
+  },
+  {
+    "name": "mumbai_marinedrive",
+    "label": "Mumbai Marine Drive",
+    "file": "mumbai_marinedrive.json"
+  },
+  {
+    "name": "bangkok_sukhumvit",
+    "label": "Bangkok Sukhumvit",
+    "file": "bangkok_sukhumvit.json"
+  },
+  {
+    "name": "tokyo_odaiba",
+    "label": "Tokyo Odaiba",
+    "file": "tokyo_odaiba.json"
+  }
+]
