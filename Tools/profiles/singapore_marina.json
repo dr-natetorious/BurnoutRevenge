@@ -1,0 +1,44 @@
+{
+  "name": "singapore_marina",
+  "label": "Singapore Marina Bay",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 150,
+  "block_h_m": 150,
+  "major_every_n_wide": 1,
+  "major_every_n_narrow": 1,
+  "jitter_pct": 0.0,
+  "height_p25_m": 30,
+  "height_p75_m": 150,
+  "height_max_m": 290,
+  "height_max_chance": 0.1,
+  "building_width_min_m": 20,
+  "building_width_max_m": 60,
+  "building_depth_m": 30,
+  "city_radius_m": 900,
+  "road_widths_m": {
+    "primary": 30,
+    "secondary": 22,
+    "residential": 14
+  },
+  "palette": "singapore_marina",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 200,
+      "height_m": 290
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        400,
+        -200
+      ],
+      "radius_m": 120
+    }
+  ]
+}

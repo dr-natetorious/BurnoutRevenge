@@ -1,0 +1,44 @@
+{
+  "name": "mumbai_marinedrive",
+  "label": "Mumbai Marine Drive",
+  "layout": "organic",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 70,
+  "block_h_m": 90,
+  "major_every_n_wide": 3,
+  "major_every_n_narrow": 3,
+  "jitter_pct": 0.18,
+  "height_p25_m": 18,
+  "height_p75_m": 55,
+  "height_max_m": 200,
+  "height_max_chance": 0.05,
+  "building_width_min_m": 10,
+  "building_width_max_m": 28,
+  "building_depth_m": 16,
+  "city_radius_m": 1000,
+  "road_widths_m": {
+    "primary": 22,
+    "secondary": 16,
+    "residential": 12
+  },
+  "palette": "mumbai_marinedrive",
+  "landmarks": [
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        0,
+        -400
+      ],
+      "radius_m": 100
+    },
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        200,
+        200
+      ],
+      "radius_m": 100,
+      "height_m": 200
+    }
+  ]
+}

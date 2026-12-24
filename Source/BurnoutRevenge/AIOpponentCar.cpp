@@ -1,5 +1,4 @@
 #include "AIOpponentCar.h"
-#include "ChaosVehicleMovementComponent.h"
 
 AAIOpponentCar::AAIOpponentCar()
 {
@@ -29,15 +28,11 @@ void AAIOpponentCar::Tick(float DeltaTime)
 
 void AAIOpponentCar::SteerTowardTarget(FVector TargetLocation)
 {
-	UChaosVehicleMovementComponent* VM = GetVehicleMovementComponent();
-	if (!VM)
-		return;
+	FVector ToTarget    = (TargetLocation - GetActorLocation()).GetSafeNormal();
+	float   SteerDot    = FVector::DotProduct(GetActorRightVector(),   ToTarget);
+	float   ForwardDot  = FVector::DotProduct(GetActorForwardVector(), ToTarget);
 
-	FVector ToTarget = (TargetLocation - GetActorLocation()).GetSafeNormal();
-	float SteerDot = FVector::DotProduct(GetActorRightVector(), ToTarget);
-	float ForwardDot = FVector::DotProduct(GetActorForwardVector(), ToTarget);
-
-	VM->SetThrottleInput(ForwardDot > 0.f ? 1.f : 0.f);
-	VM->SetBrakeInput(ForwardDot < -0.3f ? 1.f : 0.f);
-	VM->SetSteeringInput(FMath::Clamp(SteerDot * SteerStrength, -1.f, 1.f));
+	SetThrottleInput(ForwardDot > 0.f ? 1.f : 0.f);
+	SetBrakeInput(ForwardDot < -0.3f ? 1.f : 0.f);
+	SetSteeringInput(FMath::Clamp(SteerDot * SteerStrength, -1.f, 1.f));
 }

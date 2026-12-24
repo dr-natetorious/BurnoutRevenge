@@ -1,0 +1,36 @@
+{
+  "name": "sf_downtown",
+  "label": "San Francisco Downtown",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 90,
+  "block_h_m": 90,
+  "major_every_n_wide": 3,
+  "major_every_n_narrow": 3,
+  "jitter_pct": 0.05,
+  "height_p25_m": 18,
+  "height_p75_m": 55,
+  "height_max_m": 260,
+  "height_max_chance": 0.04,
+  "building_width_min_m": 10,
+  "building_width_max_m": 28,
+  "building_depth_m": 16,
+  "city_radius_m": 700,
+  "road_widths_m": {
+    "primary": 20,
+    "secondary": 16,
+    "residential": 12
+  },
+  "palette": "sf_downtown",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        100,
+        200
+      ],
+      "radius_m": 100,
+      "height_m": 260
+    }
+  ]
+}

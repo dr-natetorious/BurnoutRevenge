@@ -1,0 +1,54 @@
+{
+  "name": "lasvegas_strip",
+  "label": "Las Vegas Strip",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 200,
+  "block_h_m": 400,
+  "major_every_n_wide": 1,
+  "major_every_n_narrow": 1,
+  "jitter_pct": 0.0,
+  "height_p25_m": 30,
+  "height_p75_m": 80,
+  "height_max_m": 200,
+  "height_max_chance": 0.15,
+  "building_width_min_m": 40,
+  "building_width_max_m": 120,
+  "building_depth_m": 60,
+  "city_radius_m": 1200,
+  "road_widths_m": {
+    "primary": 40,
+    "secondary": 28,
+    "residential": 16
+  },
+  "palette": "lasvegas_strip",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 200,
+      "height_m": 180
+    },
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        600,
+        0
+      ],
+      "radius_m": 150,
+      "height_m": 150
+    },
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        -600,
+        0
+      ],
+      "radius_m": 150,
+      "height_m": 160
+    }
+  ]
+}

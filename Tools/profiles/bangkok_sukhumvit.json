@@ -1,0 +1,36 @@
+{
+  "name": "bangkok_sukhumvit",
+  "label": "Bangkok Sukhumvit",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 100,
+  "block_h_m": 150,
+  "major_every_n_wide": 2,
+  "major_every_n_narrow": 2,
+  "jitter_pct": 0.1,
+  "height_p25_m": 18,
+  "height_p75_m": 60,
+  "height_max_m": 300,
+  "height_max_chance": 0.06,
+  "building_width_min_m": 12,
+  "building_width_max_m": 35,
+  "building_depth_m": 18,
+  "city_radius_m": 900,
+  "road_widths_m": {
+    "primary": 26,
+    "secondary": 20,
+    "residential": 12
+  },
+  "palette": "bangkok_sukhumvit",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 120,
+      "height_m": 300
+    }
+  ]
+}

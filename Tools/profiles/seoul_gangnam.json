@@ -1,0 +1,36 @@
+{
+  "name": "seoul_gangnam",
+  "label": "Seoul Gangnam",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 100,
+  "block_h_m": 200,
+  "major_every_n_wide": 2,
+  "major_every_n_narrow": 2,
+  "jitter_pct": 0.05,
+  "height_p25_m": 25,
+  "height_p75_m": 80,
+  "height_max_m": 300,
+  "height_max_chance": 0.06,
+  "building_width_min_m": 15,
+  "building_width_max_m": 40,
+  "building_depth_m": 20,
+  "city_radius_m": 900,
+  "road_widths_m": {
+    "primary": 28,
+    "secondary": 20,
+    "residential": 12
+  },
+  "palette": "seoul_gangnam",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        200,
+        0
+      ],
+      "radius_m": 150,
+      "height_m": 300
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "rome_colosseum",
+  "label": "Rome Colosseum",
+  "layout": "organic",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 60,
+  "block_h_m": 70,
+  "major_every_n_wide": 3,
+  "major_every_n_narrow": 3,
+  "jitter_pct": 0.25,
+  "height_p25_m": 15,
+  "height_p75_m": 24,
+  "height_max_m": 60,
+  "height_max_chance": 0.01,
+  "building_width_min_m": 8,
+  "building_width_max_m": 25,
+  "building_depth_m": 14,
+  "city_radius_m": 800,
+  "road_widths_m": {
+    "primary": 20,
+    "secondary": 14,
+    "residential": 12
+  },
+  "palette": "rome_colosseum",
+  "landmarks": [
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 120
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        -300,
+        200
+      ],
+      "radius_m": 80
+    }
+  ]
+}

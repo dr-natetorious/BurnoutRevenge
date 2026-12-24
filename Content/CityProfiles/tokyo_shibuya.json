@@ -1,0 +1,44 @@
+{
+  "name": "tokyo_shibuya",
+  "label": "Tokyo Shibuya",
+  "layout": "organic",
+  "grid_angle_deg": 5.0,
+  "block_w_m": 55,
+  "block_h_m": 55,
+  "major_every_n_wide": 3,
+  "major_every_n_narrow": 3,
+  "jitter_pct": 0.25,
+  "height_p25_m": 12,
+  "height_p75_m": 45,
+  "height_max_m": 230,
+  "height_max_chance": 0.05,
+  "building_width_min_m": 6,
+  "building_width_max_m": 20,
+  "building_depth_m": 12,
+  "city_radius_m": 700,
+  "road_widths_m": {
+    "primary": 18,
+    "secondary": 14,
+    "residential": 12
+  },
+  "palette": "tokyo_shibuya",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        150,
+        100
+      ],
+      "radius_m": 120,
+      "height_m": 230
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        -50,
+        -100
+      ],
+      "radius_m": 80
+    }
+  ]
+}

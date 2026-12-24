@@ -12,10 +12,13 @@ public class BurnoutRevenge : ModuleRules
 			"CoreUObject",
 			"Engine",
 			"InputCore",
-			"ChaosVehicles",
+			"EnhancedInput",
 			"PhysicsCore",
 			"RHI",
-			"RenderCore"
+			"RenderCore",
+			"Json",
+			"JsonUtilities",
+			"ProceduralMeshComponent"
 		});
 	}
 }

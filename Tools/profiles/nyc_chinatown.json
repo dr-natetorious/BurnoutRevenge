@@ -1,0 +1,44 @@
+{
+  "name": "nyc_chinatown",
+  "label": "NYC Chinatown",
+  "layout": "grid",
+  "grid_angle_deg": 29.0,
+  "block_w_m": 270,
+  "block_h_m": 80,
+  "major_every_n_wide": 1,
+  "major_every_n_narrow": 5,
+  "jitter_pct": 0.0,
+  "height_p25_m": 9,
+  "height_p75_m": 24,
+  "height_max_m": 120,
+  "height_max_chance": 0.03,
+  "building_width_min_m": 8,
+  "building_width_max_m": 22,
+  "building_depth_m": 14,
+  "city_radius_m": 800,
+  "road_widths_m": {
+    "primary": 20,
+    "secondary": 16,
+    "residential": 12
+  },
+  "palette": "nyc_chinatown",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        300,
+        200
+      ],
+      "radius_m": 100,
+      "height_m": 200
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        -200,
+        -300
+      ],
+      "radius_m": 60
+    }
+  ]
+}

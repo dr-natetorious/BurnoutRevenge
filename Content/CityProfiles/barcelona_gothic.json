@@ -1,0 +1,44 @@
+{
+  "name": "barcelona_gothic",
+  "label": "Barcelona Gothic",
+  "layout": "organic",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 40,
+  "block_h_m": 40,
+  "major_every_n_wide": 4,
+  "major_every_n_narrow": 4,
+  "jitter_pct": 0.3,
+  "height_p25_m": 18,
+  "height_p75_m": 28,
+  "height_max_m": 80,
+  "height_max_chance": 0.02,
+  "building_width_min_m": 6,
+  "building_width_max_m": 16,
+  "building_depth_m": 12,
+  "city_radius_m": 700,
+  "road_widths_m": {
+    "primary": 20,
+    "secondary": 14,
+    "residential": 12
+  },
+  "palette": "barcelona_gothic",
+  "landmarks": [
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 80
+    },
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        300,
+        400
+      ],
+      "radius_m": 60,
+      "height_m": 170
+    }
+  ]
+}

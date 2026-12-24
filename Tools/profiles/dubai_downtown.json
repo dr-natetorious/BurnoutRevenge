@@ -1,0 +1,53 @@
+{
+  "name": "dubai_downtown",
+  "label": "Dubai Downtown",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 200,
+  "block_h_m": 200,
+  "major_every_n_wide": 1,
+  "major_every_n_narrow": 1,
+  "jitter_pct": 0.0,
+  "height_p25_m": 40,
+  "height_p75_m": 200,
+  "height_max_m": 830,
+  "height_max_chance": 0.12,
+  "building_width_min_m": 30,
+  "building_width_max_m": 80,
+  "building_depth_m": 40,
+  "city_radius_m": 1100,
+  "road_widths_m": {
+    "primary": 40,
+    "secondary": 30,
+    "residential": 18
+  },
+  "palette": "dubai_downtown",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        0,
+        0
+      ],
+      "radius_m": 80,
+      "height_m": 830
+    },
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        400,
+        -300
+      ],
+      "radius_m": 150,
+      "height_m": 350
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        -300,
+        400
+      ],
+      "radius_m": 200
+    }
+  ]
+}

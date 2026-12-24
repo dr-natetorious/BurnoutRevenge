@@ -1,0 +1,44 @@
+{
+  "name": "sydney_cbd",
+  "label": "Sydney CBD",
+  "layout": "grid",
+  "grid_angle_deg": 0.0,
+  "block_w_m": 100,
+  "block_h_m": 100,
+  "major_every_n_wide": 2,
+  "major_every_n_narrow": 2,
+  "jitter_pct": 0.08,
+  "height_p25_m": 20,
+  "height_p75_m": 80,
+  "height_max_m": 310,
+  "height_max_chance": 0.05,
+  "building_width_min_m": 12,
+  "building_width_max_m": 35,
+  "building_depth_m": 18,
+  "city_radius_m": 800,
+  "road_widths_m": {
+    "primary": 22,
+    "secondary": 16,
+    "residential": 12
+  },
+  "palette": "sydney_cbd",
+  "landmarks": [
+    {
+      "type": "tower_cluster",
+      "offset_m": [
+        100,
+        0
+      ],
+      "radius_m": 120,
+      "height_m": 310
+    },
+    {
+      "type": "open_plaza",
+      "offset_m": [
+        0,
+        -400
+      ],
+      "radius_m": 150
+    }
+  ]
+}
